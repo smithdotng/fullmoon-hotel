@@ -84,6 +84,7 @@ export default function SiteHeader() {
                   </span>
                 </a>
                 <ul>
+                  <li><a href="/spa">Spa</a></li>
                   <li><a href="/gym">Gym</a></li>
                   <li><a href="/laundry">Laundry</a></li>
                 </ul>
